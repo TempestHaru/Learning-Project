@@ -1,0 +1,6 @@
+Fireball, Action, Deal 1+LV damage to target unit. (LV refers to your champion's level.)
+Taiji, Phantasia, Reservable.
+Neophyte, Ally, On Attack: empower 2.
+Kongming, Champion, On Enter: Gain the Shifting Current mastery.
+WaterSpirit, Champion, On Enter: Draw seven card.
+FireSpirit, Champion, On Enter: Draw seven card.
